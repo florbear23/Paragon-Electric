@@ -14,7 +14,7 @@
 
 <header class="site-header">
   <div class="header-inner">
-    <a href="index.html" class="logo"><img src="img/logo.jpg" alt="Paragon Electric LLC"></a>
+    <a href="index.html" class="logo"><img src="img/logo.jpg" alt="Paragon Electric LLC" width="364" height="112"></a>
     <nav class="main-nav" id="main-nav">
       <a href="index.html" aria-current="page">Home</a>
       <a href="about.html">About</a>
@@ -33,7 +33,12 @@
 </header>
 
 <section class="hero">
-  <img class="hero-bg" src="img/hero-van.jpg" alt="Paragon Electric service van overlooking the Portland skyline and Mount Hood">
+  <img class="hero-bg" src="img/hero-exterior-lighting-1733.jpg"
+       srcset="img/hero-exterior-lighting-1000.jpg 1000w, img/hero-exterior-lighting-1400.jpg 1400w, img/hero-exterior-lighting-1733.jpg 1733w"
+       sizes="100vw"
+       width="1733" height="1305"
+       alt="Exterior wall and step lighting glowing at dusk on a landscaped property"
+       fetchpriority="high" decoding="async">
   <div class="container">
     <div class="hero-copy">
       <h1>Powering homes. Businesses. Our community.</h1>
@@ -107,7 +112,12 @@
         <a href="services.html" class="btn btn-dark">View All Services <span class="arw">↗</span></a>
       </div>
       <div class="framed wide">
-        <img src="img/about-panel-work.jpg" alt="Paragon Electric technician working on an electrical panel">
+          <img src="img/home-interior-lighting-1400.jpg"
+               srcset="img/home-interior-lighting-700.jpg 700w, img/home-interior-lighting-1400.jpg 1400w"
+               sizes="(max-width: 800px) 92vw, 600px"
+               width="1400" height="875"
+               alt="Finished interior with recessed ceiling lighting and skylights"
+               loading="lazy" decoding="async">
       </div>
     </div>
   </div>
@@ -150,6 +160,39 @@
 
 <section class="section">
   <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Our Work</span>
+      <h2>A look at recent projects.</h2>
+    </div>
+    <div class="media-duo offset">
+        <figure class="media-figure">
+          <div class="framed wide">
+            <img src="img/home-kitchen-remodel-1400.jpg"
+                 srcset="img/home-kitchen-remodel-700.jpg 700w, img/home-kitchen-remodel-1400.jpg 1400w"
+                 sizes="(max-width: 800px) 92vw, 600px"
+                 width="1400" height="875"
+                 alt="Kitchen with under-cabinet and recessed lighting installed by Paragon Electric"
+                 loading="lazy" decoding="async">
+          </div>
+          <span class="media-cap">Residential — kitchen lighting and power</span>
+        </figure>
+        <figure class="media-figure">
+          <div class="framed upright">
+            <img src="img/home-panel-craft-979.jpg"
+                 srcset="img/home-panel-craft-600.jpg 600w, img/home-panel-craft-979.jpg 979w"
+                 sizes="(max-width: 800px) 92vw, 600px"
+                 width="979" height="1305"
+                 alt="Newly installed electrical panel with neatly dressed and labelled circuits"
+                 loading="lazy" decoding="async">
+          </div>
+          <span class="media-cap">New-construction panel, circuits labelled</span>
+        </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
     <div class="feature-card">
       <div class="feature-split">
         <div class="feature-item">
@@ -166,6 +209,20 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="container">
+    <div class="media-band cinematic">
+      <img src="img/home-warehouse-band-1733.jpg"
+           srcset="img/home-warehouse-band-1000.jpg 1000w, img/home-warehouse-band-1400.jpg 1400w, img/home-warehouse-band-1733.jpg 1733w"
+           sizes="(max-width: 1290px) 94vw, 1210px"
+           width="1733" height="743"
+           alt="Warehouse interior lit by rows of newly installed high-bay LED fixtures"
+           loading="lazy" decoding="async">
+    </div>
+    <span class="media-cap">Commercial high-bay lighting installation</span>
   </div>
 </section>
 
@@ -208,7 +265,7 @@
   </div>
   <div class="footer-nav">
     <div class="footer-brand">
-      <img src="img/logo.jpg" alt="Paragon Electric LLC">
+      <img src="img/logo.jpg" alt="Paragon Electric LLC" width="364" height="112">
       <p>Licensed electrical contractor serving Beaverton and the Portland metro area.</p>
       <div class="value">Oregon CCB #254108</div>
     </div>
