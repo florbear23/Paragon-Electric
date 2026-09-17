@@ -46,53 +46,26 @@
   <div class="container">
     <div class="split top">
       <div class="form-panel">
-        <span class="eyebrow">Request a Quote</span>
-        <h2 style="font-size:clamp(24px,2.6vw,32px); margin-bottom:var(--space-5);">What do you need done?</h2>
-        <form id="quote-form" novalidate>
-          <span class="form-group-label">Your Contact Info</span>
-          <div class="form-row">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" autocomplete="name" required>
-            <span class="form-error">Please enter your name.</span>
-          </div>
-          <div class="form-row">
-            <label for="phone">Phone</label>
-            <input type="tel" id="phone" name="phone" autocomplete="tel" required>
-            <span class="form-error">Please enter a phone number.</span>
-          </div>
-          <div class="form-row">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
-            <span class="form-error">Please enter a valid email address.</span>
-          </div>
-
-          <span class="form-group-label">Project Details</span>
-          <div class="form-row">
-            <label for="service">Service Needed</label>
-            <select id="service" name="service" required>
-              <option value="">Select a service…</option>
-              <option>Residential Electrical</option>
-              <option>Commercial Electrical</option>
-              <option>Electrical Repair</option>
-              <option>Panel Change or Upgrade</option>
-              <option>Whole-Home Rewiring</option>
-              <option>Lighting &amp; Installation</option>
-              <option>Under-Eave Lighting</option>
-              <option>EV Charging</option>
-              <option>Generator Installation</option>
-              <option>Smart Home &amp; Low-Voltage Wiring</option>
-              <option>Safety Inspection</option>
-            </select>
-            <span class="form-error">Please select a service.</span>
-          </div>
-          <div class="form-row">
-            <label for="details">Tell us about the job</label>
-            <textarea id="details" name="details"></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block">Send Request <span class="arw">↗</span></button>
-          <p class="form-note">Prefer to call or text? (360) 839-9646</p>
-        </form>
-        <div class="form-success">Thanks, we got your message. We&#8217;ll be in touch soon to talk about the job.</div>
+        <div class="form-embed">
+          <iframe
+            src="https://api.leadconnectorhq.com/widget/form/BdQgiWZGa0y3XqH8svKt"
+            id="inline-BdQgiWZGa0y3XqH8svKt"
+            title="Request a quote from Paragon Electric"
+            data-layout="{'id':'INLINE'}"
+            data-trigger-type="alwaysShow"
+            data-trigger-value=""
+            data-activation-type="alwaysActivated"
+            data-activation-value=""
+            data-deactivation-type="neverDeactivate"
+            data-deactivation-value=""
+            data-form-name="Form Quote Request"
+            data-height="829"
+            data-layout-iframe-id="inline-BdQgiWZGa0y3XqH8svKt"
+            data-form-id="BdQgiWZGa0y3XqH8svKt"
+            data-cookie-consent="true"
+            data-cookie-consent-provider="auto"></iframe>
+        </div>
+        <p class="form-note">Prefer to call or text? (360) 839-9646</p>
       </div>
 
       <div class="feature-card">
@@ -193,5 +166,6 @@
 </div>
 
 <script src="js/main.js"></script>
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
 </body>
 </html>
