@@ -1,0 +1,1 @@
+{"cleanUrls": true, "trailingSlash": false, "headers": [{"source": "/(.*)", "has": [{"type": "host", "value": "paragon-electric.vercel.app"}], "headers": [{"key": "X-Robots-Tag", "value": "noindex, nofollow"}]}]}
